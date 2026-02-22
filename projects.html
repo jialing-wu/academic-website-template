@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Your Name</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Caveat:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Your Name — Research projects and funded initiatives.">
+<meta property="og:title" content="Projects — Your Name">
+<meta property="og:description" content="Your Name — Research projects and funded initiatives.">
+<meta property="og:image" content="https://yourusername.github.io/assets/images/photo.jpg">
+<meta property="og:type" content="website">
+</head>
+<body>
+
+<nav id="nav"><div class="nav-inner">
+  <a class="nav-brand" href="index.html">Your Name</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Bio</a></li>
+    <li><a href="background.html">Background</a></li>
+    <li><a href="publications.html">Publications</a></li>
+    <li><a href="teaching.html">Teaching</a></li>
+    <li><a href="projects.html" class="active">Projects</a></li>
+    <li><a href="resources.html">Resources</a></li>
+  </ul>
+<button class="nav-toggle" aria-label="Menu" onclick="this.classList.toggle('open');this.previousElementSibling.classList.toggle('open')"><span></span></button></div></nav>
+
+<div class="pg-head"><h1>Projects</h1><p>Funded research projects and collaborative initiatives.</p></div>
+
+<section class="wrap" style="padding-bottom:64px">
+  <div class="proj-grid">
+    <div class="proj-item">
+      <img class="proj-thumb" src="assets/images/proj-1.jpg" alt="Project 1">
+      <div class="proj-body">
+        <h3>Project Title One</h3>
+        <div class="proj-period">2025 – Present</div>
+        <p>Brief description of the project goals, significance, and your role.</p>
+        <div class="proj-meta">
+          <div class="proj-meta-row"><span class="proj-label">Team</span><span class="proj-meta-val"><a href="#" target="_blank">PI Name</a>, Co-PI Name &amp; Your Name</span></div>
+          <div class="proj-meta-row"><span class="proj-label">Collaborators</span><span class="proj-meta-val"><a href="#" target="_blank">Collaborator</a> (University), <a href="#" target="_blank">Collaborator</a> (University)</span></div>
+          <div class="proj-meta-row"><span class="proj-label">Funding</span><span class="proj-meta-val">Funding Agency Name</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="proj-item">
+      <img class="proj-thumb" src="assets/images/proj-2.jpg" alt="Project 2">
+      <div class="proj-body">
+        <h3><a href="#" target="_blank">Project Title Two</a></h3>
+        <div class="proj-period">2023 – 2025</div>
+        <p>Description of a completed or ongoing project and its outcomes.</p>
+        <div class="proj-meta">
+          <div class="proj-meta-row"><span class="proj-label">Team</span><span class="proj-meta-val"><a href="#" target="_blank">PI Name</a> &amp; Your Name</span></div>
+          <div class="proj-meta-row"><span class="proj-label">Collaborators</span><span class="proj-meta-val"><a href="#" target="_blank">Name</a> (University), <a href="#" target="_blank">Name</a> (University)</span></div>
+          <div class="proj-meta-row"><span class="proj-label">Funding</span><span class="proj-meta-val">Funding Agency Name</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-l">© 2026 Your Name</div>
+  <div class="foot-r">
+    <a href="https://scholar.google.com/citations?user=YOURID" target="_blank">Scholar</a>
+    <a href="https://www.linkedin.com/in/yourprofile/" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled',window.scrollY>40));
+const b=document.querySelector('.btt');window.addEventListener('scroll',()=>{if(b)b.classList.toggle('show',window.scrollY>300)});
+</script>
+<button class="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+</body>
+</html>

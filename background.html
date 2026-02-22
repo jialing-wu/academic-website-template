@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Background — Your Name</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Caveat:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Your Name — Education, experience, awards, and professional background.">
+<meta property="og:title" content="Background — Your Name">
+<meta property="og:description" content="Your Name — Education, experience, awards, and professional background.">
+<meta property="og:image" content="https://yourusername.github.io/assets/images/photo.jpg">
+<meta property="og:type" content="website">
+</head>
+<body>
+
+<nav id="nav"><div class="nav-inner">
+  <a class="nav-brand" href="index.html">Your Name</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Bio</a></li>
+    <li><a href="background.html" class="active">Background</a></li>
+    <li><a href="publications.html">Publications</a></li>
+    <li><a href="teaching.html">Teaching</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="resources.html">Resources</a></li>
+  </ul>
+<button class="nav-toggle" aria-label="Menu" onclick="this.classList.toggle('open');this.previousElementSibling.classList.toggle('open')"><span></span></button></div></nav>
+
+<div class="pg-head"><h1>Background</h1></div>
+
+<section class="wrap" style="padding-bottom:64px">
+
+  <div class="section-label">Education</div>
+  <div class="timeline">
+    <div class="t-item"><div class="t-date">2024 – 2028 (Expected)</div><div class="t-title"><a href="#" target="_blank">University One</a></div><div class="t-sub">Ph.D. in Your Field · Advisor: Dr. Advisor Name</div><div class="t-desc">City, State, Country</div></div>
+    <div class="t-item"><div class="t-date">2022 – 2024</div><div class="t-title"><a href="#" target="_blank">University Two</a></div><div class="t-sub">M.S. in Your Field</div><div class="t-desc">City, State, Country</div></div>
+    <div class="t-item"><div class="t-date">2018 – 2022</div><div class="t-title">University Three</div><div class="t-sub">B.S. in Your Field</div><div class="t-desc">City, Country</div></div>
+  </div>
+
+  <div class="section-label" style="margin-top:48px">Research Experience</div>
+  <div class="timeline">
+    <div class="t-item"><div class="t-date">2024 – Present</div><div class="t-title">Graduate Research Assistant</div><div class="t-sub">with <a href="#" target="_blank">Dr. Advisor Name</a> · University One</div><div class="t-desc">Brief description of your research responsibilities, projects, and methods used.</div></div>
+    <div class="t-item"><div class="t-date">2023 – 2024</div><div class="t-title">Research Assistant</div><div class="t-sub">with <a href="#" target="_blank">Dr. Collaborator Name</a> · University Two</div><div class="t-desc">Description of your previous research experience and contributions.</div></div>
+  </div>
+
+  <div class="section-label" style="margin-top:48px">Industry Experience</div>
+  <div class="timeline">
+    <div class="t-item"><div class="t-date">Summer 2024</div><div class="t-title">Research Intern</div><div class="t-sub"><a href="#" target="_blank">Company Name</a> · City, Country</div><div class="t-desc">Brief description of your internship role and accomplishments.</div></div>
+  </div>
+
+  <div class="section-label" style="margin-top:48px">Awards</div>
+  <div class="a-item"><span class="a-icon">✦</span><div class="a-text"><span class="a-yr">2025</span> <a href="#" target="_blank">Fellowship Name</a>, Granting Organization</div></div>
+  <div class="a-item"><span class="a-icon">✦</span><div class="a-text"><span class="a-yr">2025</span> Best Paper Award, Conference Name</div></div>
+  <div class="a-item"><span class="a-icon">✦</span><div class="a-text"><span class="a-yr">2024</span> Scholarship Name, University</div></div>
+
+  <div class="section-label" style="margin-top:48px">Skills</div>
+  <div class="skills-row">
+    <div class="skill-group"><h4>Methods</h4><div class="skill-tags"><span class="skill-tag">Qualitative Analysis</span><span class="skill-tag">Survey Design</span><span class="skill-tag">Mixed Methods</span><span class="skill-tag">NLP</span></div></div>
+    <div class="skill-group"><h4>Tools</h4><div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">R</span><span class="skill-tag">SPSS</span><span class="skill-tag">LaTeX</span></div></div>
+  </div>
+
+</section>
+
+<footer>
+  <div class="foot-l">© 2026 Your Name</div>
+  <div class="foot-r">
+    <a href="https://scholar.google.com/citations?user=YOURID" target="_blank">Scholar</a>
+    <a href="https://www.linkedin.com/in/yourprofile/" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled',window.scrollY>40));
+const b=document.querySelector('.btt');window.addEventListener('scroll',()=>{if(b)b.classList.toggle('show',window.scrollY>300)});
+</script>
+<button class="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+</body>
+</html>

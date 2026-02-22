@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Publications — Your Name</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Caveat:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Your Name — Publications and conference papers.">
+<meta property="og:title" content="Publications — Your Name">
+<meta property="og:description" content="Your Name — Publications and conference papers.">
+<meta property="og:image" content="https://yourusername.github.io/assets/images/photo.jpg">
+<meta property="og:type" content="website">
+</head>
+<body>
+
+<nav id="nav"><div class="nav-inner">
+  <a class="nav-brand" href="index.html">Your Name</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Bio</a></li>
+    <li><a href="background.html">Background</a></li>
+    <li><a href="publications.html" class="active">Publications</a></li>
+    <li><a href="teaching.html">Teaching</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="resources.html">Resources</a></li>
+  </ul>
+<button class="nav-toggle" aria-label="Menu" onclick="this.classList.toggle('open');this.previousElementSibling.classList.toggle('open')"><span></span></button></div></nav>
+
+<div class="pg-head"><h1>Publications</h1><p>Journal articles, conference papers, and forthcoming work. <a href="https://scholar.google.com/citations?user=YOURID" class="btn-link" style="font-size:14px" target="_blank">Google Scholar ↗</a></p></div>
+
+<section class="wrap" style="padding-bottom:64px">
+  <h2 class="pub-yr">2026 <span style="font-family:var(--sans);font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-left:12px">Forthcoming</span></h2>
+  <div class="pub-item"><div class="pub-text"><strong>Last, F.</strong>, & Coauthor, A. (2026). Title of your forthcoming paper. <em>Conference or Journal Name.</em></div></div>
+  <div class="pub-item"><div class="pub-text"><strong>Last, F.</strong>, Coauthor, B., & Coauthor, C. (2026). Another forthcoming paper title. <em>Conference or Journal Name.</em></div></div>
+
+  <h2 class="pub-yr">2025</h2>
+  <div class="pub-item"><div class="pub-text"><strong>Last, F.</strong>, & Coauthor, A. (2025). Title of your published paper with a best paper award. <em>Conference Name.</em></div><div class="pub-meta"><a href="#" class="pub-link" target="_blank">Paper</a><a href="#" class="pub-link" target="_blank">Slides</a><span class="pub-badge">🏆 Best Paper</span></div></div>
+  <div class="pub-item"><div class="pub-text">Coauthor, B., <strong>Last, F.</strong>, & Coauthor, C. (2025). A collaborative paper title. <em>Journal Name, 12</em>(3), 45–67.</div><div class="pub-meta"><a href="#" class="pub-link" target="_blank">Paper</a><a href="#" class="pub-link" target="_blank">DOI</a></div></div>
+  <div class="pub-item"><div class="pub-text">Coauthor, D., <strong>Last, F.</strong>, & Coauthor, E. (2025). Another paper title from 2025. <em>Conference Name.</em></div><div class="pub-meta"><a href="#" class="pub-link" target="_blank">Paper</a></div></div>
+
+  <h2 class="pub-yr">2024</h2>
+  <div class="pub-item"><div class="pub-text"><strong>Last, F.</strong>, & Coauthor, A. (2024). Your earliest published paper title. <em>Conference Name.</em></div><div class="pub-meta"><a href="#" class="pub-link" target="_blank">Paper</a><a href="#" class="pub-link" target="_blank">Slides</a></div></div>
+</section>
+
+<footer>
+  <div class="foot-l">© 2026 Your Name</div>
+  <div class="foot-r">
+    <a href="https://scholar.google.com/citations?user=YOURID" target="_blank">Scholar</a>
+    <a href="https://www.linkedin.com/in/yourprofile/" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>document.getElementById('nav').classList.toggle('scrolled',window.scrollY>40));
+const b=document.querySelector('.btt');window.addEventListener('scroll',()=>{if(b)b.classList.toggle('show',window.scrollY>300)});
+</script>
+<button class="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+</body>
+</html>
